@@ -1,0 +1,153 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 30px 40px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+.header {
+    border-bottom: 2px solid black;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.profile-section h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: black;
+}
+
+.title {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.contact-info p {
+    font-size: 0.9rem;
+    margin: 4px 0;
+    color: #555;
+}
+
+.contact-info i {
+    margin-right: 8px;
+    color:black;
+}
+
+.social-links a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+.section h2 {
+    font-size: 1.6rem;
+    color: black;
+    margin-bottom: 15px;
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.skill-category h3 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.skill-category ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.education-item, .certification-item {
+    margin-bottom: 15px;
+}
+
+.institution {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 4px;
+}
+
+.date {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.description {
+    font-size: 0.95rem;
+    color: #444;
+}
+
+.languages {
+    display: flex;
+    gap: 40px;
+}
+
+.language-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.language {
+    font-weight: 600;
+    color: #333;
+}
+
+.level {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.soft-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-tag {
+    background-color: black;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
